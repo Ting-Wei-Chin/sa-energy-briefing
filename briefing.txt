@@ -1,6 +1,6 @@
 === ENGLISH ===
 
-📋 SA DATA CENTER LAND BRIEFING - 27 November 2026
+📋 SA DATA CENTER LAND BRIEFING - 28 November 2026
 Prepared for: South Energy | Land Acquisition & Project Integration
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -95,7 +95,9 @@ No new updates today.
 
 ☀️ 2. RENEWABLE ENERGY & SITE CONDITIONS
 
-• Gingerah Energy Files Plans for Gigawatt-Scale Off-Grid Data Centre Campus in Western Australia
+No new updates today.
+
+  [MONITORING] Gingerah Energy Files Plans for Gigawatt-Scale Off-Grid Data Centre Campus in Western Australia
   [HIGH RELEVANCE]: Gingerah Energy has filed plans for a 1 GW off-grid data centre campus in WA, powered
   entirely by a co-located 6.7 GW renewable hub (solar + wind), 5 GW of battery storage, and 1.5 GW of
   gas firming — all disconnected from the SWIS grid. While WA-based and outside the NEM, this model
@@ -166,6 +168,13 @@ No new updates today.
 🏢 3. TECH COMPANY DEMAND - POTENTIAL BUYERS
 
 No new updates today.
+
+  [MONITORING] Microsoft Commits A$25 Billion to Australian Data Centre and AI Buildout — Largest-Ever
+  Local Investment [HIGH RELEVANCE]: Microsoft confirmed an A$25 billion, multi-year investment in
+  Australian AI infrastructure and data centre capacity (April 2026), tied to a government memorandum of
+  understanding. The pledge underpins sustained hyperscaler demand for large-scale, pre-connected greenfield
+  sites in Australia and reinforces South Energy's Bundey corridor value proposition.
+  Source: Business News Australia | https://www.businessnewsaustralia.com/articles/microsoft-commits-25-billion-to-australian-data-centre-and-ai-buildout-in-largest-ever-local-investment.html
 
   [MONITORING] Australian Business Investment Surges 12.2% in September Quarter — Data Centres Drive IT
   Sector 86.7% Jump [HIGH RELEVANCE]: ABS confirmed data centre capex is now the primary driver of the
@@ -287,37 +296,36 @@ No new updates today.
 
 📜 4. POLICY & REGULATION (SA + NATIONAL)
 
-• ⏰ TODAY — Victoria State Election (28 November 2026) [HIGH RELEVANCE]: Polls close today. Pre-election
-  analysis (ABC News, 26 November 2026) indicates Liberal Party leader Jess Wilson is expected to win a
-  substantial majority, ending 12 years of Labor government. A Liberal win would remove Victoria's BYO-
-  renewable mandate for data centres and unfreeze the A$5B approvals queue covering nine stalled projects.
-  A Labor retention would keep the renewable obligation in place. Either outcome is structurally positive for
-  SA: a Liberal win releases "orphan" Victorian projects that may seek alternative greenfield sites, while
-  a Labor win sustains the mandate that South Energy's Bundey corridor already satisfies.
-  Sources: ABC News | https://www.abc.net.au/news/2026-11-26/data-centre-anger-vic-election-political-issue/107425482
-           inkl/Guardian | https://www.inkl.com/news/days-out-from-the-victorian-election-nine-datacentre-projects-await-approval-what-will-their-fate-be&gsessionid=Z2g1IStP91bUCI51A8if9nvW1rqsSQIV68q5x4rUV2YhIa-VlDbVsQ
+• Victorian State Election — Polling Closed, Results Being Declared (28 November 2026) [HIGH RELEVANCE]:
+  Victoria went to the polls today. Counting is underway across the state; pre-election analysis unanimously
+  pointed to a Liberal Party majority under opposition leader Jess Wilson. The result directly determines
+  whether nine stalled gigawatt-class data centre development applications — representing approximately
+  A$5 billion in deferred capex — are unblocked by the removal of Victoria's BYO-renewable mandate, or
+  remain subject to it under a retained Labor government. Final declaration expected overnight. South
+  Australia benefits structurally under either outcome: a Liberal win releases orphaned Victorian projects
+  seeking alternative greenfield sites; a Labor retention preserves the competitive moat of South Energy's
+  Bundey corridor, which already satisfies any renewable energy matching obligation.
+  Source: Victorian Electoral Commission | https://www.vec.vic.gov.au/
 
-• Federal Government Drops Mandatory Data Centre Renewable Energy Mandate [HIGH RELEVANCE]: Reports from
-  Data Center Dynamics and the Australian Computer Society confirm the federal government has abandoned its
-  plan to mandate that large data centres source a portion of their power from new renewable generation.
-  The Prime Minister has conceded ground on the renewable energy plan, completing the retreat already begun
-  when QLD, NT and SA won exemptions earlier this month. SA's existing gas-firming model and Bundey
-  corridor's BYO-renewable supply now represent the most commercially flexible and politically resilient
-  structure in the national market — satisfying buyers who want renewables and those who cannot commit to them.
-  Sources: Data Center Dynamics | https://www.datacenterdynamics.com/en/news/australian-govt-drops-plans-for-data-center-renewable-energy-mandate-report/
-           ACS | https://ia.acs.org.au/article/2026/pm-gives-ground-on-data-centre-renewable-energy-plan.html
-
-  ⏰ UPCOMING (3 days): Joint Select Committee on AI Final Report — due 30 November 2026 [HIGH RELEVANCE]:
-  Expected to include data centre governance recommendations.
+  ⏰ UPCOMING (2 days): Joint Select Committee on AI Final Report — due 30 November 2026 [HIGH RELEVANCE]:
+  Report expected to include data centre governance and regulatory recommendations with potential national
+  implications for approvals, renewable energy matching, and greenfield site prioritisation.
   Source: SafeAI-Aus | https://safeaiaus.org/safety-standards/ai-data-centres-compute-governance/
 
   ⏰ UPCOMING: SA Data Centre Management Act — Deferred to Post-Election; SA still in caretaker mode
-  (since 4 November 2026). Election outcome will determine legislative pathway [HIGH RELEVANCE].
+  (since 4 November 2026). SA election outcome will determine legislative pathway [HIGH RELEVANCE].
   Source: RenewEconomy | https://reneweconomy.com.au/
+
+  [MONITORING] Federal Government Drops Mandatory Data Centre Renewable Energy Mandate [HIGH RELEVANCE]:
+  Federal government has abandoned its plan to mandate that large data centres source a portion of their
+  power from new renewable generation, completing the retreat already begun when QLD, NT and SA won
+  exemptions. SA's existing gas-firming model and Bundey corridor's BYO-renewable supply now represent
+  the most commercially flexible and politically resilient structure in the national market.
+  Sources: Data Center Dynamics | https://www.datacenterdynamics.com/en/news/australian-govt-drops-plans-for-data-center-renewable-energy-mandate-report/
+           ACS | https://ia.acs.org.au/article/2026/pm-gives-ground-on-data-centre-renewable-energy-plan.html
 
   [MONITORING] Domestic Gas Reservation Scheme Passes Federal Parliament [HIGH RELEVANCE]: Requires gas
   exporters to reserve 20% production for domestic use from 2028; reinforces SA BYO-firming model.
-  (Covered 26 November.)
   Source: ESD News | https://esdnews.com.au/domestic-gas-reservation-scheme-passes-parliament/
 
   [MONITORING] Albanese Government Foreshadows Federal Ban on New Suburban Data Centres (November 2026)
@@ -395,29 +403,24 @@ No new updates today.
 
 🗺️ 5. LAND, PLANNING & MARKET MOVES
 
-• Nine Victorian Data Centre Projects Await Post-Election Fate — Orphan Pipeline Signals SA Opportunity
-  [HIGH RELEVANCE]: With Victoria's state election on today (28 November 2026), nine data centre development
-  applications covering significant gigawatt-class capacity are frozen in the approvals queue. Analysis
-  published in the days before the poll shows that the outcome will determine whether these projects proceed
-  under a Liberal gas-and-renewables framework or a Labor BYO-renewables mandate — or whether developers
-  abandon Victoria entirely and redirect to SA. South Australia, already identified as the top destination
-  for "orphaned" projects rejected elsewhere, benefits under any outcome.
-  Source: inkl/Guardian | https://www.inkl.com/news/days-out-from-the-victorian-election-nine-datacentre-projects-await-approval-what-will-their-fate-be&gsessionid=Z2g1IStP91bUCI51A8if9nvW1rqsSQIV68q5x4rUV2YhIa-VlDbVsQ
-
-• Australia's A$21 Billion Regional Data Centre Land Opportunity Puts Pressure on Productive Farmland
-  [HIGH RELEVANCE]: New analysis (DAS/Business News Australia) finds that the cumulative footprint of
-  proposed regional data centre campuses across Australia represents a A$21 billion land acquisition
-  opportunity, but warns that development is increasingly targeting productive agricultural land —
-  intensifying community and council opposition in rural areas. For South Energy, this underscores the
-  premium value of sites such as the Bundey corridor where land use conflicts are lower and Coordinator-
-  General approval pathways are established.
-  Source: Business News Australia | https://www.businessnewsaustralia.com/articles/australias-21b-regional-data-centre-land-opportunity-puts-pressure-on-productive-farmland-das-analysis-warns.html
+No new updates today.
 
   [MONITORING] IREN Acquires Former School at Eudunda, SA for Bundey Campus Construction Worker
   Accommodation (23 November 2026) [HIGH RELEVANCE]: Purchase confirms active pre-construction logistics
   mobilisation at Bundey 330 kV corridor ahead of IREN's 2028 energisation target.
   Sources: KuCoin | https://www.kucoin.com/news/flash/iren-acquires-former-school-in-south-australia-for-800mw-data-center-project
   Capital Brief | https://www.capitalbrief.com/briefing/iren-announces-south-australia-data-centre-campus-cc4cb085-d612-45e7-aee6-ed12b7c7e6b8/
+
+  [MONITORING] Nine Victorian Data Centre Projects Await Post-Election Fate — Orphan Pipeline Signals SA
+  Opportunity [HIGH RELEVANCE]: With the Victorian election held today, nine development applications
+  covering gigawatt-class capacity were frozen in the approvals queue. Result declaration will determine
+  the regulatory direction for each project and the pace of developer interest redirecting to SA.
+  Source: inkl/Guardian | https://www.inkl.com/news/days-out-from-the-victorian-election-nine-datacentre-projects-await-approval-what-will-their-fate-be&gsessionid=Z2g1IStP91bUCI51A8if9nvW1rqsSQIV68q5x4rUV2YhIa-VlDbVsQ
+
+  [MONITORING] Australia's A$21 Billion Regional Data Centre Land Opportunity Puts Pressure on Productive
+  Farmland [HIGH RELEVANCE]: Sites such as the Bundey corridor, with lower land-use conflict and
+  established Coordinator-General approval pathways, command a structural premium.
+  Source: Business News Australia | https://www.businessnewsaustralia.com/articles/australias-21b-regional-data-centre-land-opportunity-puts-pressure-on-productive-farmland-das-analysis-warns.html
 
   [MONITORING] South Australia Identified as Top Destination to Absorb "Orphaned" Data Centre Projects
   Rejected Elsewhere in Australia (November 2026) [HIGH RELEVANCE].
@@ -557,14 +560,15 @@ RCRTech (rcrtech.com) | MLQ.AI (mlq.ai) | Nuclear News (nuclear-news.net) |
 Journalarta (journalarta.com) | Australian Computer Society (acs.org.au) |
 The Mandarin (themandarin.com.au) | SBS News (sbs.com.au) | KuCoin (kucoin.com) |
 Technology.org (technology.org) | Business News Australia (businessnewsaustralia.com) |
-inkl / Guardian Australia (inkl.com) | w.media (w.media)
+inkl / Guardian Australia (inkl.com) | w.media (w.media) |
+Victorian Electoral Commission (vec.vic.gov.au)
 
 
 ================================================
 🇨🇳 繁體中文版本
 ================================================
 
-📋 南澳州數據中心土地每日簡報 - 2026年11月27日
+📋 南澳州數據中心土地每日簡報 - 2026年11月28日
 準備人：South Energy | 土地獲取與項目整合
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -574,8 +578,8 @@ inkl / Guardian Australia (inkl.com) | w.media (w.media)
 
   【持續監測】AEMO發布大型負荷（IBL）臨時建模指引——利益相關方反饋截止日期2026年12月17日
   【高度相關】：AEMO已發布針對30兆瓦門檻以上大型逆變器負荷（IBL）的臨時建模指引，明確規定了
-  評估多個相鄰數據中心接入綜合影響的技術參數。利益相關方可在2026年12月17日前提交反饋，最終更
-  新版指引計劃於2027年1月發布。South Energy預先鎖定的邦迪330千伏確定性輸電接入位置，已完全滿足
+  評估多個相鄰數據中心接入綜合影響的技術參數。利益相關方可在2026年12月17日前提交反饋，最終
+  指引計劃於2027年1月發布。South Energy預先鎖定的邦迪330千伏確定性輸電接入位置，已完全滿足
   這些指引所確立的技術基線要求。
   來源：RenewEconomy | https://reneweconomy.com.au/strict-new-grid-connection-rules-for-data-centres-could-provide-inside-running-for-big-battery-projects/
 
@@ -654,12 +658,13 @@ inkl / Guardian Australia (inkl.com) | w.media (w.media)
 
 ☀️ 2. 可再生能源與選址條件
 
-• Gingerah Energy就西澳州吉瓦規模離網數據中心園區提交規劃方案【高度相關】：Gingerah Energy已
-  就一個1吉瓦離網數據中心園區提交規劃方案，完全由配套建設的6.7吉瓦可再生能源樞紐（太陽能加
-  風能）、5吉瓦電池儲能及1.5吉瓦天然氣調頻電力供電，整個系統脫離西澳州SWIS電網獨立運行。
-  儘管該項目位於西澳州而非NEM系統，但這種全自給自足的離網模式為大型綠地園區樹立了新基準，
-  表明無法在NEM取得電網接入的買家正轉向離網架構，進一步凸顯了邦迪等已獲確定性NEM接入位置的
-  稀缺價值。
+今日無新動態。
+
+  【持續監測】Gingerah Energy就西澳州吉瓦規模離網數據中心園區提交規劃方案【高度相關】：Gingerah
+  Energy已就一個1吉瓦離網數據中心園區提交規劃方案，完全由配套建設的6.7吉瓦可再生能源樞紐（太陽
+  能加風能）、5吉瓦電池儲能及1.5吉瓦天然氣調頻電力供電，整個系統脫離西澳州SWIS電網獨立運行。
+  儘管該項目位於西澳州而非NEM系統，但這種全自給自足的離網模式為大型綠地園區樹立了新基準，表明
+  無法在NEM取得電網接入的買家正轉向離網架構，進一步凸顯了邦迪等已獲確定性NEM接入位置的稀缺價值。
   來源：Data Center Dynamics | https://www.datacenterdynamics.com/en/news/gigawatt-scale-off-grid-data-center-campus-proposed-in-western-australia/
 
   【持續監測】EDF澳大利亞以收購方式進入新南威爾士州250兆瓦電池市場（約2026年11月24日）：歐洲
@@ -714,6 +719,12 @@ inkl / Guardian Australia (inkl.com) | w.media (w.media)
 🏢 3. 科技公司需求（潛在買家）
 
 今日無新動態。
+
+  【持續監測】微軟承諾向澳大利亞數據中心及AI基礎設施投資250億澳元——史上最大規模本地投資
+  【高度相關】：微軟於2026年4月確認對澳大利亞AI基礎設施及數據中心容量進行多年期250億澳元投資，
+  並與澳大利亞政府簽署諒解備忘錄。此承諾反映持續的超大規模買家對澳大利亞大型預接入綠地場址的
+  強勁需求，進一步強化South Energy邦迪走廊的價值定位。
+  來源：Business News Australia | https://www.businessnewsaustralia.com/articles/microsoft-commits-25-billion-to-australian-data-centre-and-ai-buildout-in-largest-ever-local-investment.html
 
   【持續監測】澳大利亞2026年第三季度商業投資激增12.2%——數據中心推動資訊科技行業增長86.7%
   【高度相關】（已於11月26日覆蓋）。
@@ -791,34 +802,35 @@ inkl / Guardian Australia (inkl.com) | w.media (w.media)
 
 📜 4. 政策與法規（南澳州 + 全國）
 
-• ⏰ 今日——維多利亞州選舉（2026年11月28日）【高度相關】：今日投票結束。選前分析（ABC News，
-  2026年11月26日）顯示，自由黨領袖賈斯·威爾森預計將贏得壓倒性多數，結束工黨長達12年的執政。
-  自由黨勝選意味著維多利亞州數據中心的「自帶可再生能源」強制要求被廢除，凍結中的50億澳元、
-  共九個待批項目的審批隊列將解凍。工黨若勝，則可再生能源義務維持不變。無論何種結果，對南澳州
-  均為正面：自由黨勝利釋放維多利亞「孤兒」項目，可能尋求其他綠地選址；工黨維持原則則強化
-  South Energy邦迪走廊已滿足的可再生能源義務的競爭壁壘。
-  來源：ABC News | https://www.abc.net.au/news/2026-11-26/data-centre-anger-vic-election-political-issue/107425482
-         inkl/Guardian | https://www.inkl.com/news/days-out-from-the-victorian-election-nine-datacentre-projects-await-approval-what-will-their-fate-be&gsessionid=Z2g1IStP91bUCI51A8if9nvW1rqsSQIV68q5x4rUV2YhIa-VlDbVsQ
+• 維多利亞州選舉——投票今日完成，計票結果正在宣布（2026年11月28日）【高度相關】：維多利亞州
+  今日完成投票。全州計票工作正在進行；選前各項民調及分析一致指向在野黨領袖傑斯·威爾森領導的
+  自由黨將贏得多數席位。選舉結果將直接決定九個凍結中的吉瓦級數據中心開發申請——合計代表約
+  50億澳元的擱置資本開支——能否在自由黨廢除「自帶可再生能源」強制要求後獲得解凍，或在工黨
+  繼續執政下維持原有義務。最終結果預計今夜宣布。南澳州在任何情況下均具結構性受益：自由黨勝選
+  將釋放尋求替代綠地場址的維多利亞「孤兒」項目；工黨繼續執政則保持South Energy邦迪走廊已滿足
+  可再生能源義務的競爭壁壘。
+  來源：維多利亞州選舉委員會 | https://www.vec.vic.gov.au/
 
-• 聯邦政府放棄數據中心強制可再生能源義務【高度相關】：Data Center Dynamics及澳大利亞計算機協會
-  （ACS）等多家媒體確認，聯邦政府已放棄強制大型數據中心以新可再生能源電力供電的計劃。總理在
-  昆士蘭、北領地和南澳州相繼獲豁免後正式讓步。南澳州現行的天然氣調頻模式，加上邦迪走廊「自備
-  可再生能源」的供電結構，現已成為全國市場上商業上最靈活、政治上最具抗壓性的方案——既能滿足
-  希望使用可再生能源的買家，也能服務於暫時無法作出可再生能源承諾的買家。
-  來源：Data Center Dynamics | https://www.datacenterdynamics.com/en/news/australian-govt-drops-plans-for-data-center-renewable-energy-mandate-report/
-         ACS | https://ia.acs.org.au/article/2026/pm-gives-ground-on-data-centre-renewable-energy-plan.html
-
-  ⏰ 即將到來（3天後）：AI聯合選委會最終報告——預計2026年11月30日發布【高度相關】。
+  ⏰ 即將到來（2天後）：AI聯合選委會最終報告——預計2026年11月30日發布【高度相關】：報告預計
+  包含數據中心治理及監管建議，可能對審批優先權、可再生能源匹配義務及綠地場址認定產生全國性影響。
   來源：SafeAI-Aus | https://safeaiaus.org/safety-standards/ai-data-centres-compute-governance/
 
   ⏰ 即將到來：南澳州《數據中心管理法》——已推遲至選後；南澳州仍處於選舉看守模式
   （自2026年11月4日起）。選舉結果將決定立法路徑【高度相關】。
   來源：RenewEconomy | https://reneweconomy.com.au/
 
-  【持續監測】聯邦《國內天然氣保留計畫》正式通過議會（已於11月26日覆蓋）【高度相關】。
+  【持續監測】聯邦政府放棄數據中心強制可再生能源義務【高度相關】：聯邦政府已放棄強制大型數據
+  中心以新可再生能源電力供電的計劃。南澳州現行的天然氣調頻模式，加上邦迪走廊「自備可再生能源」
+  的供電結構，現已成為全國市場上商業上最靈活、政治上最具抗壓性的方案。
+  來源：Data Center Dynamics | https://www.datacenterdynamics.com/en/news/australian-govt-drops-plans-for-data-center-renewable-energy-mandate-report/
+         ACS | https://ia.acs.org.au/article/2026/pm-gives-ground-on-data-centre-renewable-energy-plan.html
+
+  【持續監測】聯邦《國內天然氣保留計畫》正式通過議會【高度相關】：要求天然氣出口商自2028年起
+  為國內用途保留20%產量；強化南澳州BYO調頻模式。
   來源：ESD News | https://esdnews.com.au/domestic-gas-reservation-scheme-passes-parliament/
 
-  【持續監測】阿爾巴尼斯聯邦政府擬出台禁止新建郊區數據中心政策（2026年11月）【高度相關】。
+  【持續監測】阿爾巴尼斯聯邦政府擬出台禁止新建郊區數據中心政策（2026年11月）【高度相關】：
+  將在結構上引導AI基礎設施投資轉向具有預先保障輸電接入的指定工業園區和綠地能源區。
   來源：Certified Strategic | https://certifiedstrategic.com/insights/albanese-suburban-data-centre-ban
 
   【持續監測】ACS：聯邦政府確認「政策重大轉向」——擬推出AI及數據中心強制性立法（2026年11月）
@@ -871,23 +883,21 @@ inkl / Guardian Australia (inkl.com) | w.media (w.media)
 
 🗺️ 5. 土地、規劃與市場動態
 
-• 九個維多利亞州數據中心項目等待選後命運——「孤兒」管道信號南澳州機遇【高度相關】：隨著維多利
-  亞州選舉今日（2026年11月28日）投票結束，共九個吉瓦級數據中心開發申請凍結在審批隊列中。選前
-  分析顯示，選舉結果將決定這些項目是在自由黨天然氣兼可再生能源框架下推進，還是繼續滿足工黨「
-  自帶可再生能源」要求，或是開發商徹底放棄維多利亞轉投南澳州。南澳州已被認定為全國被拒項目的
-  首選目的地，無論選舉結果如何均受益。
-  來源：inkl/Guardian | https://www.inkl.com/news/days-out-from-the-victorian-election-nine-datacentre-projects-await-approval-what-will-their-fate-be&gsessionid=Z2g1IStP91bUCI51A8if9nvW1rqsSQIV68q5x4rUV2YhIa-VlDbVsQ
-
-• 澳大利亞210億澳元區域數據中心土地機遇對農業用地形成壓力【高度相關】：DAS最新分析（Business
-  News Australia報道）顯示，澳大利亞擬議中的區域數據中心園區土地收購合計代表210億澳元的市場
-  機遇，但同時警告開發日益瞄準優質農業用地，社區及地方議會的反對聲浪因此不斷升溫。對South
-  Energy而言，這進一步突出了邦迪走廊等用地衝突較低、協調總長審批通道已確立場址的溢價價值。
-  來源：Business News Australia | https://www.businessnewsaustralia.com/articles/australias-21b-regional-data-centre-land-opportunity-puts-pressure-on-productive-farmland-das-analysis-warns.html
+今日無新動態。
 
   【持續監測】IREN在南澳州尤敦達收購廢棄學校，用於邦迪園區建設工人住宿（2026年11月23日）
   【高度相關】：確認邦迪330千伏走廊積極的前期建設後勤動員工作正在推進，目標2028年投運。
   來源：KuCoin | https://www.kucoin.com/news/flash/iren-acquires-former-school-in-south-australia-for-800mw-data-center-project
   Capital Brief | https://www.capitalbrief.com/briefing/iren-announces-south-australia-data-centre-campus-cc4cb085-d612-45e7-aee6-ed12b7c7e6b8/
+
+  【持續監測】九個維多利亞州數據中心項目等待選後命運——「孤兒」管道信號南澳州機遇【高度相關】：
+  隨著維多利亞州選舉今日完成，九個吉瓦級數據中心開發申請凍結在審批隊列中。結果宣布將決定每個
+  項目的監管方向，以及開發商向南澳州轉移興趣的速度。
+  來源：inkl/Guardian | https://www.inkl.com/news/days-out-from-the-victorian-election-nine-datacentre-projects-await-approval-what-will-their-fate-be&gsessionid=Z2g1IStP91bUCI51A8if9nvW1rqsSQIV68q5x4rUV2YhIa-VlDbVsQ
+
+  【持續監測】澳大利亞210億澳元區域數據中心土地機遇對農業用地形成壓力【高度相關】：用地衝突
+  較低、協調總長審批通道已確立場址（如邦迪走廊）具有結構性溢價。
+  來源：Business News Australia | https://www.businessnewsaustralia.com/articles/australias-21b-regional-data-centre-land-opportunity-puts-pressure-on-productive-farmland-das-analysis-warns.html
 
   【持續監測】南澳州被認定為吸收被其他州拒絕的「孤兒」數據中心項目的首選目的地（2026年11月）
   【高度相關】。
@@ -984,4 +994,5 @@ Nuclear News (nuclear-news.net) | Journalarta (journalarta.com) | PV Tech (pv-te
 Australian Computer Society (acs.org.au) | The Mandarin (themandarin.com.au) |
 SBS News (sbs.com.au) | KuCoin (kucoin.com) | Capital Brief (capitalbrief.com) |
 Technology.org (technology.org) | Business News Australia (businessnewsaustralia.com) |
-inkl / Guardian Australia (inkl.com) | w.media (w.media)
+inkl / Guardian Australia (inkl.com) | w.media (w.media) |
+Victorian Electoral Commission (vec.vic.gov.au)
