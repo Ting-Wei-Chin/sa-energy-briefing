@@ -1,6 +1,6 @@
 === ENGLISH ===
 
-📋 SA DATA CENTER LAND BRIEFING - 30 November 2026
+📋 SA DATA CENTER LAND BRIEFING - 1 December 2026
 Prepared for: South Energy | Land Acquisition & Project Integration
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -78,7 +78,9 @@ No new updates today.
 
 ☀️ 2. RENEWABLE ENERGY & SITE CONDITIONS
 
-• Federal Government Opens Fifth CIS Tender for Up to 5 GW of Renewable Generation and Storage (30 November 2026) [HIGH RELEVANCE]: The federal government's Capacity Investment Scheme (CIS) has opened its fifth tender round, seeking up to 5 GW of new renewable generation and storage from across Australia. The CIS provides government underwriting that derisk new clean energy projects, directly reducing the cost and risk for data centre developers needing to source new-build renewables to satisfy energy matching obligations. For South Energy: projects adjacent to the Bundey 330 kV corridor — including the 300 MW Bundey Solar Farm already holding a CIS contract — become more competitive as the scheme deepens the pool of underwritten supply that anchor tenants such as IREN can contract against.
+No new updates today.
+
+  [MONITORING] Federal Government Opens Fifth CIS Tender for Up to 5 GW of Renewable Generation and Storage (30 November 2026) [HIGH RELEVANCE]: The federal government's Capacity Investment Scheme (CIS) has opened its fifth tender round, seeking up to 5 GW of new renewable generation and storage from across Australia. The CIS provides government underwriting that derisk new clean energy projects, directly reducing the cost and risk for data centre developers needing to source new-build renewables to satisfy energy matching obligations. For South Energy: projects adjacent to the Bundey 330 kV corridor — including the 300 MW Bundey Solar Farm already holding a CIS contract — become more competitive as the scheme deepens the pool of underwritten supply that anchor tenants such as IREN can contract against.
   Source: ESD News | https://esdnews.com.au/
 
   [MONITORING] Gingerah Energy Files Plans for Gigawatt-Scale Off-Grid Data Centre Campus in Western Australia [HIGH RELEVANCE]: Gingerah Energy has filed plans for a 1 GW off-grid data centre campus in WA, powered entirely by a co-located 6.7 GW renewable hub (solar + wind), 5 GW of battery storage, and 1.5 GW of gas firming — all disconnected from the SWIS grid. This model establishes a new benchmark for fully self-sufficient greenfield campuses and signals that buyers unable to secure NEM grid connections are now exploring off-grid architectures; this pressure redirects NEM-connected demand toward proven corridors such as Bundey.
@@ -304,6 +306,12 @@ No new updates today.
 
 No new updates today.
 
+  [MONITORING] Macquarie Data Centres to Acquire Macquarie Park Campus Land and Buildings from Keppel DC REIT — AU$90M Loan Note [HIGH RELEVANCE]: Macquarie Data Centres is in the process of acquiring the freehold land and buildings of its existing Sydney Macquarie Park campus from Keppel DC REIT, with the deal partially funded by a AU$90 million loan note issued to Keppel. This is a separate transaction from Macquarie's recently filed planning application for a new 200 MW campus. The acquisition consolidates Macquarie's control over its core Sydney assets, signals active capital deployment by domestic operators, and reinforces the premium attached to sites with both freehold ownership and secured grid access — the structural model South Energy's Bundey corridor offers buyers.
+  Source: Data Center Dynamics | https://www.datacenterdynamics.com/en/news/australias-macquarie-dc-acquires-intellicentre-campus-in-sydney-from-keppel/
+
+  [MONITORING] Partners Group / GreenSquareDC Acquires First Sydney Brownfield Campus — Expandable to 96 MW [HIGH RELEVANCE]: Partners Group's data centre platform GreenSquareDC has acquired its first Sydney site, a brownfield data centre with an existing powered shell and an adjoining landbank enabling expansion to 96 MW. This acquisition signals that European institutional private equity (Partners Group manages >US$150B in assets) is now acquiring operational Australian data centre assets in addition to greenfield development rights, reinforcing the depth of institutional capital targeting the sector and the premium buyers are willing to pay for sites with pre-approved capacity.
+  Source: Data Center Dynamics | https://www.datacenterdynamics.com/en/news/partners-group-acquires-australian-data-center-firm-greensquaredc/
+
   [MONITORING] Victorian Election Liberal Majority Confirmed — Nine Stalled Victorian Data Centre DAs Likely to Progress; SA Competitive Advantage Maintained [HIGH RELEVANCE]: The nine gigawatt-class data centre DAs frozen during Victoria's election caretaker period are expected to advance under the incoming Liberal government. SA's pre-secured 330 kV grid connection, completed Coordinator-General approval pathway, and IREN anchor-tenant confirmation maintain a structural advantage of 2–4 years over Victorian greenfield sites. (Covered 29 November.)
   Sources: ABC News | https://www.abc.net.au/news/elections/vic/2026/results
            Guardian/inkl | https://www.inkl.com/news/days-out-from-the-victorian-election-nine-datacentre-projects-await-approval-what-will-their-fate-be
@@ -430,14 +438,16 @@ Technology.org (technology.org) | Business News Australia (businessnewsaustralia
 inkl / Guardian Australia (inkl.com) | w.media (w.media) |
 Victorian Electoral Commission (vec.vic.gov.au) | SA Farmer (safarmer.com.au) |
 Poliwave (poliwave.com) | MinterEllison (minterellison.com) | NCC Group (nccgroup.com) |
-ScreenHub (screenhub.com.au) | Good Ancestors Project (goodancestors.org.au)
+ScreenHub (screenhub.com.au) | Good Ancestors Project (goodancestors.org.au) |
+Partners Group (partnersgroup.com) | GreenSquareDC (greensquaredc.com.au) |
+Keppel DC REIT (keppeldcreit.com)
 
 
 ================================================
 🇨🇳 繁體中文版本
 ================================================
 
-📋 南澳州數據中心土地每日簡報 - 2026年11月30日
+📋 南澳州數據中心土地每日簡報 - 2026年12月1日
 準備人：South Energy | 土地獲取與項目整合
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -517,12 +527,14 @@ ScreenHub (screenhub.com.au) | Good Ancestors Project (goodancestors.org.au)
 
 ☀️ 2. 可再生能源與選址條件
 
-• 聯邦政府開放第五輪CIS招標——新建可再生能源及儲能最高達5吉瓦（2026年11月30日）【高度相關】：
-  聯邦政府容量投資計畫（CIS）第五輪招標正式開放，向澳大利亞全境徵集最高5吉瓦新建可再生能源發電
-  及儲能項目。CIS通過政府兜底承諾機制降低新能源項目投資風險，直接降低數據中心開發商採購新建可再
-  生能源以滿足能源匹配義務的成本和風險。對South Energy的影響：邦迪330千伏走廊周邊項目（包括已獲
-  CIS合約的300兆瓦邦迪光伏電站）競爭力進一步增強，IREN等錨定租戶可對接的承保電力供應規模持續
-  擴大，邦迪走廊的清潔能源供應優勢得到進一步鞏固。
+今日無新動態。
+
+  【持續監測】聯邦政府開放第五輪CIS招標——新建可再生能源及儲能最高達5吉瓦（2026年11月30日）
+  【高度相關】：聯邦政府容量投資計畫（CIS）第五輪招標正式開放，向澳大利亞全境徵集最高5吉瓦新建
+  可再生能源發電及儲能項目。CIS通過政府兜底承諾機制降低新能源項目投資風險，直接降低數據中心開發
+  商採購新建可再生能源以滿足能源匹配義務的成本和風險。對South Energy的影響：邦迪330千伏走廊周邊
+  項目（包括已獲CIS合約的300兆瓦邦迪光伏電站）競爭力進一步增強，IREN等錨定租戶可對接的承保電力
+  供應規模持續擴大，邦迪走廊的清潔能源供應優勢得到進一步鞏固。
   來源：ESD News | https://esdnews.com.au/
 
   【持續監測】Gingerah Energy就西澳州吉瓦規模離網數據中心園區提交規劃方案【高度相關】：
@@ -710,6 +722,20 @@ ScreenHub (screenhub.com.au) | Good Ancestors Project (goodancestors.org.au)
 
 今日無新動態。
 
+  【持續監測】麥格理數據中心以9,000萬澳元貸款票據向吉寶DC REIT收購麥格理公園園區土地及建築物
+  【高度相關】：麥格理數據中心正在從吉寶DC REIT手中收購其位於悉尼麥格理公園現有園區的土地及建
+  築物，部分資金來自向吉寶DC REIT發行的9,000萬澳元貸款票據。此交易獨立於麥格理近期就新建200兆
+  瓦園區提交的規劃申請，側重鞏固對其現有核心悉尼資產的控制權。此舉強化了兼備土地所有權和確定性
+  電網接入的選址模式之溢價邏輯——而這正是South Energy邦迪走廊對潛在買家所能提供的核心價值。
+  來源：Data Center Dynamics | https://www.datacenterdynamics.com/en/news/australias-macquarie-dc-acquires-intellicentre-campus-in-sydney-from-keppel/
+
+  【持續監測】Partners Group / GreenSquareDC收購悉尼首個棕地園區——可擴展至96兆瓦【高度相關】：
+  Partners Group旗下數據中心平台GreenSquareDC已收購其在悉尼的首個選址，為現有帶電外殼的棕地數
+  據中心，附帶可擴展至96兆瓦算力容量的毗鄰土地儲備。此次收購顯示，歐洲機構私募股權資本（Partners
+  Group管理資產逾1,500億美元）不僅積極購買綠地開發權，更已直接收購澳大利亞現有數據中心資產，進
+  一步佐證了機構資本對具備預批核容量之選址所願意支付的溢價。
+  來源：Data Center Dynamics | https://www.datacenterdynamics.com/en/news/partners-group-acquires-australian-data-center-firm-greensquaredc/
+
   【持續監測】維多利亞州自由黨多數席位確認——九個凍結中的數據中心開發申請預計推進；南澳州競爭
   優勢依然穩固【高度相關】：九個在看守期間凍結的吉瓦級數據中心開發申請預計在更寬鬆監管框架下推
   進。南澳州邦迪走廊預先鎖定的接入位置，相對於需從零開始完成審批的維多利亞州綠地場址，仍保有
@@ -808,4 +834,5 @@ Technology.org (technology.org) | Business News Australia (businessnewsaustralia
 inkl / Guardian Australia (inkl.com) | w.media (w.media) |
 Victorian Electoral Commission (vec.vic.gov.au) | SA Farmer (safarmer.com.au) |
 Poliwave (poliwave.com) | MinterEllison (minterellison.com) | NCC Group (nccgroup.com) |
-ScreenHub (screenhub.com.au) | Good Ancestors Project (goodancestors.org.au)
+ScreenHub (screenhub.com.au) | Good Ancestors Project (goodancestors.org.au) |
+Partners Group (partnersgroup.com) | Keppel DC REIT (keppeldcreit.com)
