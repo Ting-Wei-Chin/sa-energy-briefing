@@ -1,18 +1,19 @@
 === ENGLISH ===
 
-📋 SA DATA CENTER LAND BRIEFING - 2 December 2026
+📋 SA DATA CENTER LAND BRIEFING - 3 December 2026
 Prepared for: South Energy | Land Acquisition & Project Integration
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 🔌 1. GRID & CONNECTION OPPORTUNITIES
 
-No new updates today.
+• [HIGH RELEVANCE] AEMO December 2026 ESOO Interim Update: Snowy 2.0 Commissioning Delayed to September 2029; Reliability Gaps Shift to NSW and Victoria (1–2 December 2026): AEMO has published a formal interim update to the 2026 Electricity Statement of Opportunities following Snowy Hydro's revised commissioning schedule. Full commercial operation for all six Snowy 2.0 units is now projected for September 2029, a 9-month delay from the December 2028 target. AEMO's modelling indicates the NEM can remain within the reliability standard overall, but NSW and Victoria now face forecast reliability gaps in winter 2029, with AEMO estimating 10.4 GWh of additional battery storage required to close them. South Australia has no forecast reliability gap identified in this update. For South Energy: this reinforces the structural superiority of SA's Bundey 330 kV corridor over NSW and Victorian greenfield sites — buyers seeking an energised, reliable connection by 2028 have one viable pathway, and it runs through Bundey.
+  Sources: RenewEconomy | https://reneweconomy.com.au/aemo-confirms-outlook-update-after-latest-snowy-delay-as-murdoch-papers-resume-rolling-blackouts-mode/
+  AEMO ESOO | https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/forecasting-and-reliability/nem-electricity-statement-of-opportunities-esoo
 
   [MONITORING] ElectraNet Selects Corridor 5 for NTx Mid North Route — Bundey to Freeling Confirmed (27 November 2026) [HIGH RELEVANCE]: ElectraNet has announced Corridor 5 as its preferred transmission corridor for the NTx Mid North section, running between Bundey and Freeling in South Australia's Mid North. The selection advances preparation of the Project Assessment Conclusions Report (PACR), still expected late 2026 / early 2027. The Bundey 330 kV node is confirmed as the anchor of the new northern transmission corridor. South Energy's pre-secured Bundey positions sit directly on this corridor. Note: corridor selection does not constitute project approval; the PACR must conclude before ElectraNet determines whether to proceed.
   Source: SA Farmer / ElectraNet NTx Project | https://www.safarmer.com.au/ntx-corridor-to-go-through-mid-north-but-still-no-answers-for-grain-producers/
 
-  [MONITORING] AEMO IBL Interim Modelling Guidelines — Stakeholder Feedback Deadline 17 December 2026
-  [HIGH RELEVANCE]: AEMO has published interim modelling guidelines for large inverter-based loads (IBLs) above the 30 MW threshold following the AEMC Package 2 final rule (12 November), formalising combined-impact assessment parameters. Submissions due 17 December 2026; final guidelines planned January 2027. South Energy's pre-secured Bundey 330 kV firm positions already satisfy the technical baseline.
+  [MONITORING] AEMO IBL Interim Modelling Guidelines — Stakeholder Feedback Deadline 17 December 2026 [HIGH RELEVANCE]: AEMO has published interim modelling guidelines for large inverter-based loads (IBLs) above the 30 MW threshold following the AEMC Package 2 final rule (12 November), formalising combined-impact assessment parameters. Submissions due 17 December 2026; final guidelines planned January 2027. South Energy's pre-secured Bundey 330 kV firm positions already satisfy the technical baseline.
   Source: RenewEconomy | https://reneweconomy.com.au/strict-new-grid-connection-rules-for-data-centres-could-provide-inside-running-for-big-battery-projects/
 
   [MONITORING] AEMO 2026–27 Summer Readiness: Hottest-20% Season Forecast; Batteries Now 13 GWh Daytime Absorption [HIGH RELEVANCE]: Grid-scale batteries have tripled their daytime absorption to 13 GWh; SA noted for transmission adjustment challenges as Project EnergyConnect settles in. Structural advantage for large load buyers at Bundey during off-peak solar hours.
@@ -131,15 +132,17 @@ No new updates today.
 
 🏢 3. TECH COMPANY DEMAND - POTENTIAL BUYERS
 
-• [HIGH RELEVANCE] Queensland Government Issues Gazette Notice Pausing A$32B Western Downs Digital Park for 60 Business Days (27 November–1 December 2026): Deputy Premier Jarrod Bleijie issued an extraordinary gazette notice directing Western Downs Regional Council to hold off deciding the A$32 billion Anthropic-anchored Western Downs Digital Park for 60 business days, citing intense electricity and water demand, pressure on community infrastructure, and approximately 730 public submissions (nearly 25,000 petition signatures against). Anthropic and developer Zerra DC issued a joint statement supporting the pause. The decision is now pushed into 2027. This is a major buying-signal redirect for South Energy: Anthropic's multiyear cloud deal with IREN targets the Bundey campus, and the Queensland freeze materially deepens the case for SA's pre-approved, pre-connected corridor as the path of least resistance for large-scale AI infrastructure in Australia.
+No new updates today.
+
+  [MONITORING] Queensland A$32B Western Downs Digital Park Planning Freeze — Anthropic/Zerra DC Decision Deferred to 2027 (1 December 2026) [HIGH RELEVANCE]: Queensland Deputy Premier Jarrod Bleijie issued a gazette notice directing Western Downs Regional Council to pause decision-making on the Anthropic-anchored Western Downs Digital Park for 60 business days, citing electricity and water demand concerns and approximately 730 public submissions (nearly 25,000 petition signatures against). Anthropic and Zerra DC issued a joint statement supporting the pause. The final decision is now deferred to 2027. This materially deepens the case for SA's pre-approved, pre-connected Bundey corridor as Australia's lowest-resistance pathway for hyperscale AI infrastructure.
   Sources: ABC News | https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382
   Forbes Australia | https://www.forbes.com.au/news/innovation/anthropic-western-downs-data-centre-planning-freeze/
   MLQ.AI | https://mlq.ai/news/queensland-pauses-decision-on-anthropic-anchored-a32b-data-centre/
 
-  [MONITORING] Microsoft Commits A$25 Billion to Australian Data Centre and AI Buildout — Largest-Ever Local Investment [HIGH RELEVANCE]: Microsoft confirmed an A$25 billion, multi-year investment in Australian AI infrastructure and data centre capacity (April 2026), tied to a government memorandum of understanding. The pledge underpins sustained hyperscaler demand for large-scale, pre-connected greenfield sites in Australia and reinforces South Energy's Bundey corridor value proposition.
+  [MONITORING] Microsoft Commits A$25 Billion to Australian Data Centre and AI Buildout — Largest-Ever Local Investment [HIGH RELEVANCE]: Microsoft confirmed an A$25 billion, multi-year investment in Australian AI infrastructure and data centre capacity (April 2026), tied to a government memorandum of understanding.
   Source: Business News Australia | https://www.businessnewsaustralia.com/articles/microsoft-commits-25-billion-to-australian-data-centre-and-ai-buildout-in-largest-ever-local-investment.html
 
-  [MONITORING] Australian Business Investment Surges 12.2% in September Quarter — Data Centres Drive IT Sector 86.7% Jump [HIGH RELEVANCE]: ABS confirmed data centre capex is now the primary driver of the national investment cycle. (Covered 26 November.)
+  [MONITORING] Australian Business Investment Surges 12.2% in September Quarter — Data Centres Drive IT Sector 86.7% Jump [HIGH RELEVANCE].
   Source: Technology.org | https://www.technology.org/2026/11/26/australia-business-investment-data-centres-september-quarter-2026/
 
   [MONITORING] Anthropic Confirms Lease with ADC/Dexus for 2.16 GW Western Downs, Queensland Campus [HIGH RELEVANCE].
@@ -148,9 +151,6 @@ No new updates today.
   [MONITORING] Singapore's Princeton Digital Group (PDG) Files for First Australian Data Center Campus — 100 MW, A$1 Billion+, Western Sydney (19 November 2026) [HIGH RELEVANCE].
   Sources: Data Center Dynamics | https://www.datacenterdynamics.com/en/news/pdg-and-stockland-file-to-develop-sydney-data-centers/
   Baxtel | https://baxtel.com/news/princeton-digital-group-linked-to-a-1b-100mw-sydney-data-centre
-
-  [MONITORING] Stockland Files Development Application for Western Sydney (Wetherill Park) Data Center (19 November 2026).
-  Source: Data Center Dynamics | https://www.datacenterdynamics.com/en/news/pdg-and-stockland-file-to-develop-sydney-data-centers/
 
   [MONITORING] COP31 Launches Voluntary Pledge for Clean-Powered AI Data Centers (16 November 2026) [HIGH RELEVANCE].
   Sources: RCRTech | https://rcrtech.com/ai-infrastructure/cop31-kicks-off-with-data-center-emissions-a-major-concern/
@@ -233,7 +233,10 @@ No new updates today.
 
 📜 4. POLICY & REGULATION (SA + NATIONAL)
 
-• [RELEVANT] Oxford Economics / The New Daily: Australian Data Centre Power Surge Could Add 20% to Household Electricity Bills (2 December 2026): A new Oxford Economics report, cited by The New Daily, warns that data centres could add up to 20% to Australian household power bills as their share of east coast grid consumption grows from approximately 3% in 2025–26 to triple that by 2030. The report intensifies political pressure on the federal government's data centre regulatory framework — including the AEMO IBL technical standards, mandatory net-generator proposals, and renewable matching obligations — and reinforces the premium placed on sites that bring pre-contracted firming and storage to their grid connection, as the Bundey corridor does.
+• [RELEVANT] AEMO Publishes Transition Plan for System Security; Energy Council Calls for Targeted Action on Coal Station Exits (Early December 2026): AEMO has released its annual Transition Plan for System Security alongside the December 2026 ESOO interim update, noting that asset owners have scheduled the retirement of seven major power stations over the next decade as electricity demand — driven heavily by data centres and electrification — is forecast to grow. The Energy Council of Australia has responded by calling for targeted government action to manage the pace and sequencing of coal exits against demand growth, warning that poorly sequenced exits could tighten reliability margins in NSW and Victoria. For South Energy: SA has zero coal generation exposure and no coal-exit sequencing risk; Bundey's pure-renewables and storage profile is structurally unaffected. This further differentiates SA from coal-dependent eastern states and reinforces the Bundey corridor's energy security premium with sophisticated hyperscaler buyers.
+  Source: ESD News | https://esdnews.com.au/energy-council-says-coal-exits-require-targeted-action/
+
+  [MONITORING] Oxford Economics / The New Daily: Australian Data Centre Power Surge Could Add 20% to Household Electricity Bills (2 December 2026): A new Oxford Economics report warned that data centres could add up to 20% to Australian household power bills as their share of east coast grid consumption grows from approximately 3% in 2025–26 to triple that by 2030. The report intensifies political pressure on the federal government's data centre regulatory framework — including the AEMO IBL technical standards, mandatory net-generator proposals, and renewable matching obligations — and reinforces the premium placed on sites that bring pre-contracted firming and storage to their grid connection, as the Bundey corridor does.
   Source: The New Daily | https://www.thenewdaily.com.au/life/tech/2026/12/03/data-centres-electricity-bills
 
   ⏰ UPCOMING: SA Data Centre Management Act — Deferred to Post-Election; SA Malinauskas Labor Government (re-elected 21 March 2026) in second term; Data Centre Management Act public consultation closed 5 November 2026, legislative pathway under development [HIGH RELEVANCE].
@@ -308,16 +311,18 @@ No new updates today.
 
 🗺️ 5. LAND, PLANNING & MARKET MOVES
 
-• [HIGH RELEVANCE] Queensland A$32B Western Downs Digital Park Planning Freeze Accelerates SA Pipeline Urgency (1 December 2026): With Queensland's Deputy Premier now having paused the Anthropic-anchored Western Downs Digital Park for 60 business days via gazette notice — pushing a final decision to 2027 — South Australia's pre-approved, pre-connected Bundey corridor stands as Australia's clearest near-term pathway for hyperscale AI infrastructure deployment. The SA Coordinator-General fast-track pathway, completed early works exemption, and IREN's executed Transmission Connection Agreement collectively give Bundey a 2–4 year structural lead over any Queensland alternative that must restart community and regulatory processes.
+No new updates today.
+
+  [MONITORING] Queensland A$32B Western Downs Digital Park Planning Freeze Accelerates SA Pipeline Urgency (1 December 2026) [HIGH RELEVANCE]: With Queensland's Deputy Premier having paused the Anthropic-anchored Western Downs Digital Park for 60 business days via gazette notice — pushing a final decision to 2027 — South Australia's pre-approved, pre-connected Bundey corridor stands as Australia's clearest near-term pathway for hyperscale AI infrastructure deployment. The SA Coordinator-General fast-track pathway, completed early works exemption, and IREN's executed Transmission Connection Agreement collectively give Bundey a 2–4 year structural lead over any Queensland alternative that must restart community and regulatory processes.
   Source: ABC News | https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382
 
-  [MONITORING] Macquarie Data Centres to Acquire Macquarie Park Campus Land and Buildings from Keppel DC REIT — AU$90M Loan Note [HIGH RELEVANCE]: Macquarie Data Centres is in the process of acquiring the freehold land and buildings of its existing Sydney Macquarie Park campus from Keppel DC REIT, with the deal partially funded by a AU$90 million loan note issued to Keppel. This is a separate transaction from Macquarie's recently filed planning application for a new 200 MW campus. The acquisition consolidates Macquarie's control over its core Sydney assets, signals active capital deployment by domestic operators, and reinforces the premium attached to sites with both freehold ownership and secured grid access — the structural model South Energy's Bundey corridor offers buyers.
+  [MONITORING] Macquarie Data Centres Acquires Macquarie Park Campus Land and Buildings from Keppel DC REIT — AU$90M Loan Note [HIGH RELEVANCE]: Macquarie Data Centres is acquiring the freehold land and buildings of its existing Sydney Macquarie Park campus from Keppel DC REIT, partially funded by a AU$90 million loan note issued to Keppel. The acquisition consolidates Macquarie's control over its core Sydney assets and reinforces the premium attached to sites with both freehold ownership and secured grid access — the structural model South Energy's Bundey corridor offers buyers.
   Source: Data Center Dynamics | https://www.datacenterdynamics.com/en/news/australias-macquarie-dc-acquires-intellicentre-campus-in-sydney-from-keppel/
 
-  [MONITORING] Partners Group / GreenSquareDC Acquires First Sydney Brownfield Campus — Expandable to 96 MW [HIGH RELEVANCE]: Partners Group's data centre platform GreenSquareDC has acquired its first Sydney site, a brownfield data centre with an existing powered shell and an adjoining landbank enabling expansion to 96 MW. This acquisition signals that European institutional private equity (Partners Group manages >US$150B in assets) is now acquiring operational Australian data centre assets in addition to greenfield development rights, reinforcing the depth of institutional capital targeting the sector and the premium buyers are willing to pay for sites with pre-approved capacity.
+  [MONITORING] Partners Group / GreenSquareDC Acquires First Sydney Brownfield Campus — Expandable to 96 MW [HIGH RELEVANCE]: Partners Group's data centre platform GreenSquareDC has acquired its first Sydney site, a brownfield data centre with an existing powered shell and an adjoining landbank enabling expansion to 96 MW. This signals European institutional private equity (Partners Group manages >US$150B in assets) now acquiring operational Australian data centre assets, reinforcing the depth of institutional capital targeting the sector.
   Source: Data Center Dynamics | https://www.datacenterdynamics.com/en/news/partners-group-acquires-australian-data-center-firm-greensquaredc/
 
-  [MONITORING] Victorian Election Liberal Majority Confirmed — Nine Stalled Victorian Data Centre DAs Likely to Progress; SA Competitive Advantage Maintained [HIGH RELEVANCE]: The nine gigawatt-class data centre DAs frozen during Victoria's election caretaker period are expected to advance under the incoming Liberal government. SA's pre-secured 330 kV grid connection, completed Coordinator-General approval pathway, and IREN anchor-tenant confirmation maintain a structural advantage of 2–4 years over Victorian greenfield sites. (Covered 29 November.)
+  [MONITORING] Victorian Election Liberal Majority Confirmed — Nine Stalled Victorian Data Centre DAs Likely to Progress; SA Competitive Advantage Maintained [HIGH RELEVANCE]: SA's pre-secured 330 kV grid connection, completed Coordinator-General approval pathway, and IREN anchor-tenant confirmation maintain a structural advantage of 2–4 years over Victorian greenfield sites. (Covered 29 November.)
   Sources: ABC News | https://www.abc.net.au/news/elections/vic/2026/results
            Guardian/inkl | https://www.inkl.com/news/days-out-from-the-victorian-election-nine-datacentre-projects-await-approval-what-will-their-fate-be
 
@@ -334,7 +339,6 @@ No new updates today.
   [MONITORING] Quantum DC Pauses Tungkillo Project — November 20–21 Community Sessions Cancelled [HIGH RELEVANCE].
   Sources: Stock Journal | https://www.stockjournal.com.au/story/9385313/tungkillo-data-centre-plan-faces-concerns-at-community-forum/
   ABC News | https://www.abc.net.au/news/2026-11-12/data-centre-industry-butts-up-against-community-challenges/107379250
-  5MU | https://www.5mu.com.au/local-news/tungkillo-data-centre-developer-pauses-plans-after-community-backlash/
 
   [MONITORING] 1414 Degrees Fully Acquires Aurora Energy Precinct and Inks Heads of Agreement for Up to 1 GW SA Data Centre Deal (November 2026) [HIGH RELEVANCE].
   Sources: ESD News | https://esdnews.com.au/1414-degrees-fully-acquires-aurora-energy-precinct/
@@ -447,20 +451,30 @@ ScreenHub (screenhub.com.au) | Good Ancestors Project (goodancestors.org.au) |
 Partners Group (partnersgroup.com) | GreenSquareDC (greensquaredc.com.au) |
 Keppel DC REIT (keppeldcreit.com) | Forbes Australia (forbes.com.au) |
 The New Daily (thenewdaily.com.au) | AI Brief (dailyaibrief.com) |
-Chip Dispatch (chipdispatch.com) | Nikkei Asia (asia.nikkei.com)
+Chip Dispatch (chipdispatch.com) | Nikkei Asia (asia.nikkei.com) |
+Energy Council of Australia (energycouncil.com.au)
 
 
 ================================================
 🇨🇳 繁體中文版本
 ================================================
 
-📋 南澳州數據中心土地每日簡報 - 2026年12月2日
+📋 南澳州數據中心土地每日簡報 - 2026年12月3日
 準備人：South Energy | 土地獲取與項目整合
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 🔌 1. 電網接入機會
 
-今日無新動態。
+• 【高度相關】AEMO 2026年12月電力供需展望（ESOO）中期更新：雪山2.0工程竣工延至2029年9月；
+  NSW與維多利亞州供電可靠性缺口前移（2026年12月1至2日）：AEMO已就2026年電力供需展望發布正式
+  中期更新，原因是雪山水電公司修訂了雪山2.0工程的投運時間表。全部六台機組的商業運行預計延至
+  2029年9月，較原定的2028年12月推遲約9個月。AEMO模型分析顯示，全國電力市場（NEM）整體仍可維
+  持在可靠性標準範圍內，但NSW與維多利亞州現面臨2029年冬季的供電可靠性缺口預測，AEMO估計需新
+  增10.4吉瓦時的電池儲能方可填補。南澳州在本次更新中無任何供電可靠性缺口預測。對South Energy
+  的影響：此更新進一步強化了南澳州邦迪330千伏走廊相對於NSW及維多利亞州新建選址的結構性優勢
+  ——尋求在2028年前完成通電、確保可靠接入的買家僅有一條可行路徑，正是邦迪走廊。
+  來源：RenewEconomy | https://reneweconomy.com.au/aemo-confirms-outlook-update-after-latest-snowy-delay-as-murdoch-papers-resume-rolling-blackouts-mode/
+  AEMO ESOO | https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/forecasting-and-reliability/nem-electricity-statement-of-opportunities-esoo
 
   【持續監測】ElectraNet確認NTx中北部路線——走廊5號（邦迪至弗里林）正式選定（2026年11月27日）
   【高度相關】：ElectraNet宣布將走廊5號作為NTx中北部輸電線路的優選路線，途經南澳州中北部的邦迪
@@ -479,7 +493,7 @@ Chip Dispatch (chipdispatch.com) | Nikkei Asia (asia.nikkei.com)
   來源：RenewEconomy | https://reneweconomy.com.au/big-batteries-to-boost-reliability-over-summer-says-aemo-as-extreme-weather-meets-changing-demand/
 
   【持續監測】ElectraNet艾爾半島電網危機：三座輸電塔被強烈天氣摧毀，3億澳元升級項目遭質疑
-  （2026年11月20至21日）【高度相關】：強化了內陸330千伏NTx走廊相對於艾爾半島輸電線路的結構優勢。
+  （2026年11月20至21日）【高度相關】。
   來源：ABC News | https://www.abc.net.au/news/2026-11-21/eyre-peninsula-blackout-puts-scrutiny-on-electranet/107410274
 
   【持續監測】AEMC最終規則「第二套方案」——30兆瓦大型負荷門檻與綜合影響評估正式生效
@@ -501,8 +515,7 @@ Chip Dispatch (chipdispatch.com) | Nikkei Asia (asia.nikkei.com)
   【高度相關】。
   來源：AEMC | https://www.aemc.gov.au/news-centre/media-releases/aemc-modernises-grid-connection-rules-accelerate-energy-transition-manage-ai-boom
 
-  【持續監測】AEMO接入計分卡：80.9吉瓦申請管道首次超越全國現有裝機容量（2026年10月22日）
-  【高度相關】。
+  【持續監測】AEMO接入計分卡：80.9吉瓦申請管道首次超越全國現有裝機容量（2026年10月22日）【高度相關】。
   來源：ESD News | https://esdnews.com.au/batteries-lead-record-pipeline-of-projects-seeking-grid-connection/
 
   【持續監測】NTx PACR里程碑：現預計2026年底至2027年初發布。走廊5號（邦迪–弗里林）已確認為
@@ -541,12 +554,12 @@ Chip Dispatch (chipdispatch.com) | Nikkei Asia (asia.nikkei.com)
   可再生能源發電及儲能項目。CIS通過政府兜底承諾機制降低新能源項目投資風險，直接降低數據中心開發
   商採購新建可再生能源以滿足能源匹配義務的成本和風險。對South Energy的影響：邦迪330千伏走廊周邊
   項目（包括已獲CIS合約的300兆瓦邦迪光伏電站）競爭力進一步增強，IREN等錨定租戶可對接的承保電力
-  供應規模持續擴大，邦迪走廊的清潔能源供應優勢得到進一步鞏固。
+  供應規模持續擴大。
   來源：ESD News | https://esdnews.com.au/
 
-  【持續監測】Gingerah Energy就西澳州吉瓦規模離網數據中心園區提交規劃方案【高度相關】：
-  Gingerah Energy在西澳州提出1吉瓦離網數據中心園區方案，配套6.7吉瓦可再生能源、5吉瓦電池儲能
-  及1.5吉瓦天然氣調峰，完全脫離SWIS電網。此模式對NEM已連網走廊（如邦迪）形成需求導向效應。
+  【持續監測】Gingerah Energy就西澳州吉瓦規模離網數據中心園區提交規劃方案【高度相關】：Gingerah
+  Energy在西澳州提出1吉瓦離網數據中心園區方案，配套6.7吉瓦可再生能源、5吉瓦電池儲能及1.5吉瓦
+  天然氣調峰，完全脫離SWIS電網。此模式對NEM已連網走廊（如邦迪）形成需求導向效應。
   來源：Data Center Dynamics | https://www.datacenterdynamics.com/en/news/gigawatt-scale-off-grid-data-center-campus-proposed-in-western-australia/
 
   【持續監測】EDF澳大利亞以收購方式進入新南威爾士州250兆瓦電池市場（約2026年11月24日）：
@@ -591,24 +604,22 @@ Chip Dispatch (chipdispatch.com) | Nikkei Asia (asia.nikkei.com)
 
 🏢 3. 科技公司需求（潛在買家）
 
-• 【高度相關】昆士蘭州政府發布政府公報，將Anthropic主導的320億澳元西部唐斯數字園區規劃審批
-  凍結60個工作日（2026年11月27日至12月1日）：昆士蘭州副州長加羅德·布萊伊（Jarrod Bleijie）發
-  出緊急政府公報命令，指示西部唐斯地區議會暫停審議價值320億澳元、由Anthropic擔任錨定租戶的西部
-  唐斯數字園區，凍結期長達60個工作日。公報列明理由包括巨大的電力與水資源需求、社區基礎設施壓力，
-  以及約730份公眾意見書（反對請願已逾2.5萬人簽署）。Anthropic與開發商Zerra DC發表聯合聲明，表示
-  支持此次暫停決定。最終決策將推遲至2027年。此舉對South Energy具有重大戰略意義：Anthropic與IREN
-  簽署的多年期雲端協議直指邦迪園區，昆士蘭州的凍結進一步確立了南澳州預批核、預接網的邦迪走廊作
-  為澳大利亞大規模AI基礎設施部署最順暢路徑的地位。
+今日無新動態。
+
+  【持續監測】昆士蘭州政府發布政府公報，將Anthropic主導的320億澳元西部唐斯數字園區規劃審批
+  凍結60個工作日（2026年12月1日）【高度相關】：昆士蘭州副州長加羅德·布萊伊（Jarrod Bleijie）
+  發出緊急政府公報命令，指示西部唐斯地區議會暫停審議價值320億澳元、由Anthropic擔任錨定租戶的
+  西部唐斯數字園區，凍結期長達60個工作日。最終決策將推遲至2027年。此舉對South Energy具有重大
+  戰略意義：Anthropic與IREN簽署的多年期雲端協議直指邦迪園區，昆士蘭州的凍結進一步確立了南澳州
+  預批核、預接網的邦迪走廊作為澳大利亞大規模AI基礎設施部署最順暢路徑的地位。
   來源：ABC News | https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382
-  Forbes Australia | https://www.forbes.com.au/news/innovation/anthropic-western-downs-data-centre-planning-freeze/
-  MLQ.AI | https://mlq.ai/news/queensland-pauses-decision-on-anthropic-anchored-a32b-data-centre/
 
   【持續監測】微軟承諾向澳大利亞數據中心及AI基礎設施投資250億澳元——史上最大規模本地投資
   【高度相關】。
   來源：Business News Australia | https://www.businessnewsaustralia.com/articles/microsoft-commits-25-billion-to-australian-data-centre-and-ai-buildout-in-largest-ever-local-investment.html
 
   【持續監測】澳大利亞2026年第三季度商業投資激增12.2%——數據中心推動資訊科技行業增長86.7%
-  【高度相關】（已於11月26日覆蓋）。
+  【高度相關】。
   來源：Technology.org | https://www.technology.org/2026/11/26/australia-business-investment-data-centres-september-quarter-2026/
 
   【持續監測】Anthropic確認與ADC/Dexus就2.16吉瓦昆士蘭達爾比（Western Downs）園區簽署租約
@@ -651,7 +662,7 @@ Chip Dispatch (chipdispatch.com) | Nikkei Asia (asia.nikkei.com)
   【高度相關】。
   來源：The Tech Capital | https://thetechcapital.com/australias-data-centre-pipeline-expands-by-5-2gw-melbourne-leads/
 
-  【持續監測】Google暫停200億澳元澳大利亞數據中心投資（2026年）【高度相關】。
+  【持續監測】Google暫停200億澳元澳大利亞數據中心投資【高度相關】。
   來源：Data Center Dynamics | https://www.datacenterdynamics.com/en/news/google-warns-aussie-govt-that-high-taxes-could-prevent-au20bn-investment/
 
   【持續監測】AirTrunk完成42.5億澳元綠色貸款（2026年10月27日）【高度相關】。
@@ -680,12 +691,21 @@ Chip Dispatch (chipdispatch.com) | Nikkei Asia (asia.nikkei.com)
 
 📜 4. 政策與法規（南澳州 + 全國）
 
-• 【相關】牛津經濟研究院（Oxford Economics）報告：數據中心電力消耗激增或致澳大利亞家庭電費上漲20%
-  （2026年12月2日）：《The New Daily》引述牛津經濟研究院最新報告警示，數據中心使用的電力在2025至
-  2026年度約佔澳大利亞東部沿海電網消耗量的3%，預計到2030年將增至三倍，可能導致居民電費最高上漲
-  20%。此報告進一步加大聯邦政府在數據中心監管框架上的政治壓力——包括AEMO大型逆變器負荷技術標
-  準、強制淨發電義務提案，及可再生能源匹配要求——並強化了自帶預先合約調頻電力和儲能的電網接入
-  選址（如邦迪走廊）的溢價邏輯。
+• 【相關】AEMO發布系統安全過渡計劃；澳大利亞能源理事會呼籲對燃煤電廠退役採取有針對性行動
+  （2026年12月初）：AEMO已隨本次ESOO中期更新同步發布年度系統安全過渡計劃，指出資產業主在未來
+  十年內已排定七座主要電廠的退役計劃，同期電力需求（主要由數據中心和電氣化驅動）預計持續快速增
+  長。澳大利亞能源理事會對此回應稱，聯邦政府有必要就燃煤電廠退役的節奏和順序採取有針對性措施，
+  警告若退役順序安排不當，可能在NSW及維多利亞州造成供電可靠性邊際收窄。對South Energy的影響：
+  南澳州沒有任何燃煤發電，完全不存在煤電退役順序風險；邦迪走廊純可再生能源加儲能的能源結構不受
+  影響。這進一步將南澳州與依賴煤電的東部各州區分開來，並強化了邦迪走廊在複雜超大規模買家眼中的
+  能源安全溢價定位。
+  來源：ESD News | https://esdnews.com.au/energy-council-says-coal-exits-require-targeted-action/
+
+  【持續監測】牛津經濟研究院報告：數據中心電力消耗激增或致澳大利亞家庭電費上漲20%
+  （2026年12月2日）：《The New Daily》引述牛津經濟研究院最新報告警示，數據中心使用的電力在
+  2025至2026年度約佔澳大利亞東部沿海電網消耗量的3%，預計到2030年將增至三倍，可能導致居民電費
+  最高上漲20%。此報告進一步加大聯邦政府在數據中心監管框架上的政治壓力，並強化了自帶預先合約
+  調頻電力和儲能的電網接入選址（如邦迪走廊）的溢價邏輯。
   來源：The New Daily | https://www.thenewdaily.com.au/life/tech/2026/12/03/data-centres-electricity-bills
 
   ⏰ 即將到來：南澳州《數據中心管理法》——已推遲至選後；南澳州馬利諾斯卡斯工黨政府（2026年3月21日
@@ -707,28 +727,42 @@ Chip Dispatch (chipdispatch.com) | Nikkei Asia (asia.nikkei.com)
   【持續監測】聯邦《國內天然氣保留計畫》正式通過議會【高度相關】。
   來源：ESD News | https://esdnews.com.au/domestic-gas-reservation-scheme-passes-parliament/
 
-  【持續監測】阿爾巴尼斯聯邦政府擬出台禁止新建郊區數據中心政策（2026年11月）【高度相關】。
+  【持續監測】阿爾巴尼斯政府預告聯邦禁止在城市郊區新建數據中心（2026年11月）【高度相關】。
   來源：Certified Strategic | https://certifiedstrategic.com/insights/albanese-suburban-data-centre-ban
 
-  【持續監測】ACS：聯邦政府確認「政策重大轉向」——擬推出AI及數據中心強制性立法（2026年11月）
-  【高度相關】。
-  來源：ACS | https://ia.acs.org.au/article/2026/govt-to-introduce-ai--data-centre-laws-in-policy-pivot.html
+  【持續監測】ACS：聯邦政府確認「政策轉向」——將立法引入強制AI及數據中心法律（2026年11月）
+  【高度相關】：草案法律目標2027年初推出；不追溯既往意圖已於2026年8月26日國家內閣確認。
+  來源：Australian Computer Society | https://ia.acs.org.au/article/2026/govt-to-introduce-ai--data-centre-laws-in-policy-pivot.html
 
-  【持續監測】新南威爾士州議會委員會建議對數據中心實施每小時100%可再生能源強制匹配要求
+  【持續監測】NSW議會委員會建議對數據中心實施強制性逐小時100%可再生能源匹配義務
   （2026年11月5日）【高度相關】。
   來源：PV Tech | https://www.pv-tech.org/australia-new-south-wales-urges-data-centres-hourly-renewable-energy-mandate/
 
-  【持續監測】昆士蘭州及北領地正式獲豁免聯邦100%可再生能源強制義務（2026年11月）【高度相關】。
+  【持續監測】昆士蘭州和北領地正式獲豁免聯邦數據中心100%可再生能源強制義務（2026年11月）
+  【高度相關】。
   來源：ESD News | https://esdnews.com.au/qld-and-nt-win-fight-to-use-fossil-fuels-to-power-data-centres/
 
-  【持續監測】南澳州能源部長明確支持燃氣為數據中心提供調頻電力（2026年11月13日）【高度相關】。
+  【持續監測】南澳州能源部長明確支持天然氣調峰用於數據中心；南澳州加入昆士蘭州和北領地，
+  反對聯邦可再生能源強制義務（2026年11月13日）【高度相關】。
   來源：ABC News | https://www.abc.net.au/news/2026-11-13/sa-gives-green-light-for-gas-to-power-data-centres/107364606
+  ESD News | https://esdnews.com.au/south-australia-joins-states-wanting-gas-backed-data-centres/
 
-  【持續監測】無黨派獨立參議員大衛·波科克呼籲對澳大利亞所有數據中心徵收5%稅
+  【持續監測】無黨派參議員大衛·波科克（David Pocock）呼籲對全澳所有數據中心徵收5%稅費
   （2026年11月8日）【高度相關】。
   來源：OzArab Media / AAP | https://ozarab.media/australia-weighs-ai-data-centre-safeguards/
 
-  【持續監測】SA AI皇家調查委員會於2026年10月1日正式啟動——數據中心明確排除在審查範圍之外。
+  【持續監測】南澳州《數據中心管理法》公眾諮詢截止（2026年11月5日）。
+  來源：SA Government / Your Say SA | https://yoursay.sa.gov.au/data-centre-management-act
+
+  【持續監測】能源北部「Ares計劃」1吉瓦北領地數據中心在NT EPA暫停評估後放棄2028年6月時間表
+  （2026年11月1日）【高度相關】。
+  來源：The Daily Guardian | https://thedailyguardian.com/news/science-tech/exclusive-australian-outback-data-centre-pulls-timeline-after-regulator-stalls-771095/
+
+  【持續監測】參議院AI及數據中心委員會報告日期延至2027年3月23日。
+  來源：Australian Parliament | https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/AIdatacentres48P
+
+  【持續監測】SA AI皇家委員會自2026年10月1日起啟動——數據中心明確不在審查範圍內：
+  協調總監快速審批通道仍為唯一核准架構。
   來源：Certified Strategic | https://certifiedstrategic.com/insights/south-australia-ai-royal-commission-data-centres-out-of-scope
 
   【持續監測】ECMC 2026年9月監管套件：強制性REGO+調頻補償義務；AEMC全容量充電成本回收；
@@ -740,86 +774,67 @@ Chip Dispatch (chipdispatch.com) | Nikkei Asia (asia.nikkei.com)
 
 🗺️ 5. 土地、規劃與市場動態
 
-• 【高度相關】昆士蘭州320億澳元西部唐斯數字園區規劃凍結加速南澳州管道緊迫性（2026年12月1日）：
-  昆士蘭州副州長已通過政府公報凍結Anthropic主導的西部唐斯數字園區60個工作日，決策推遲至2027年，
-  南澳州預批核、預接網的邦迪走廊已成為澳大利亞大規模AI基礎設施部署最清晰、最順暢的近期路徑。
-  SA協調總長快速審批路徑、早期施工豁免法規，以及IREN已執行的輸電接入協議，共同確立了邦迪走廊
-  相對任何需要重啟社區和監管流程的昆士蘭替代方案，擁有2至4年的結構性領先優勢。
+今日無新動態。
+
+  【持續監測】昆士蘭州320億澳元西部唐斯數字園區規劃凍結加速南澳州項目管道緊迫性
+  （2026年12月1日）【高度相關】：昆士蘭州副州長已通過政府公報暫停凍結Anthropic主導的西部唐斯
+  數字園區規劃審批60個工作日，決策推遲至2027年。南澳州預批核、預接網的邦迪走廊已成為澳大利亞
+  大規模AI基礎設施部署最清晰、最順暢的近期路徑。SA協調總監快速審批通道、早期施工豁免法規，以及
+  IREN已執行的輸電接入協議，共同確立了邦迪走廊較任何需重啟社區和監管流程的昆士蘭替代方案擁有
+  2至4年的結構性領先優勢。
   來源：ABC News | https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382
 
-  【持續監測】麥格理數據中心以9,000萬澳元貸款票據向吉寶DC REIT收購麥格理公園園區土地及建築物
-  【高度相關】。
+  【持續監測】麥格理數據中心從Keppel DC REIT收購麥格理公園園區土地及建築物——9000萬澳元
+  貸款票據【高度相關】。
   來源：Data Center Dynamics | https://www.datacenterdynamics.com/en/news/australias-macquarie-dc-acquires-intellicentre-campus-in-sydney-from-keppel/
 
-  【持續監測】Partners Group / GreenSquareDC收購悉尼首個棕地園區——可擴展至96兆瓦【高度相關】。
+  【持續監測】Partners Group / GreenSquareDC收購悉尼首個棕地園區——可擴容至96兆瓦【高度相關】。
   來源：Data Center Dynamics | https://www.datacenterdynamics.com/en/news/partners-group-acquires-australian-data-center-firm-greensquaredc/
 
-  【持續監測】維多利亞州自由黨多數席位確認——九個凍結中的數據中心開發申請預計推進；南澳州競爭
-  優勢依然穩固【高度相關】（已於11月29日覆蓋）。
+  【持續監測】維多利亞州選舉自由黨多數席位確認——九個停滯的維多利亞州數據中心開發申請預計
+  將推進；南澳州競爭優勢維持【高度相關】（已於11月29日覆蓋）。
   來源：ABC News | https://www.abc.net.au/news/elections/vic/2026/results
 
-  【持續監測】IREN在南澳州尤敦達收購廢棄學校，用於邦迪園區建設工人住宿（2026年11月23日）
-  【高度相關】。
+  【持續監測】IREN在南澳州尤敦達（Eudunda）收購前學校用地，用於邦迪園區建設工人住宿
+  （2026年11月23日）【高度相關】。
   來源：KuCoin | https://www.kucoin.com/news/flash/iren-acquires-former-school-in-south-australia-for-800mw-data-center-project
+  Capital Brief | https://www.capitalbrief.com/briefing/iren-announces-south-australia-data-centre-campus-cc4cb085-d612-45e7-aee6-ed12b7c7e6b8/
 
-  【持續監測】澳大利亞210億澳元區域數據中心土地機遇對農業用地形成壓力【高度相關】。
+  【持續監測】澳大利亞210億澳元區域數據中心土地機遇對優質農業用地帶來競爭壓力【高度相關】。
   來源：Business News Australia | https://www.businessnewsaustralia.com/articles/australias-21b-regional-data-centre-land-opportunity-puts-pressure-on-productive-farmland-das-analysis-warns.html
 
-  【持續監測】南澳州被認定為吸收被其他州拒絕的「孤兒」數據中心項目的首選目的地（2026年11月）
-  【高度相關】。
+  【持續監測】南澳州被認定為澳大利亞各地遭拒「孤兒」數據中心項目的首選轉移目的地
+  （2026年11月）【高度相關】。
   來源：The Mandarin | https://www.themandarin.com.au/325596-south-australia-positions-to-rehome-data-centre-orphans/
 
-  【持續監測】Quantum DC暫停東吉洛項目（2026年11月）【高度相關】。
-  來源：Stock Journal | https://www.stockjournal.com.au/story/9385313/tungkillo-data-centre-plan-faces-concerns-at-community-forum/
-
-  【持續監測】1414 Degrees完全收購Aurora能源園區並就最高1吉瓦南澳州數據中心交易簽署意向書
+  【持續監測】1414度完全收購Aurora能源前驅園區，並就南澳州最高1吉瓦數據中心交易簽署框架協議
   （2026年11月）【高度相關】。
   來源：ESD News | https://esdnews.com.au/1414-degrees-fully-acquires-aurora-energy-precinct/
 
-  【持續監測】Quantum DC正式放棄2026年就1,200兆瓦阿德萊德地區園區申請開發許可（2026年11月12日）
+  【持續監測】Quantum DC正式放棄2026年阿德萊德周邊1,200兆瓦園區開發申請（2026年11月12日）
   【高度相關】。
   來源：Bloomberg | https://www.bloomberg.com/news/articles/2026-11-12/another-data-center-halts-in-australia-as-public-backlash-rises
 
-  【持續監測】維多利亞州馬里比農、休姆及布里姆班市議會對新數據中心開發項目實施暫停令
-  （2026年11月）【高度相關】。
-
-  【持續監測】阿古斯塔港市議會就Firmus 1,300兆瓦數據中心提案被蒙在鼓裡（2026年11月6日）
-  【高度相關】。
-  來源：InDaily | https://www.indailysa.com.au/news/just-in/2026/11/06/major-data-centre-proposal-leaves-sa-council-in-the-dark
-
-  【持續監測】南澳州地方政府協會（LGA SA）呼籲議會在數據中心規劃中擁有更大話語權（2026年）
-  【高度相關】。
-  來源：LGA SA | https://www.lga.sa.gov.au/news-and-events/news/latest-news/2026/lga-calls-for-councils-to-have-a-stronger-voice-on-data-centre-planning
-
-  【持續監測】澳大利亞聯邦銀行將澳大利亞數據中心建設管道上調至2,600億澳元（2026年10月27日）
-  【高度相關】。
-  來源：CBA | https://www.commbank.com.au/articles/newsroom/2026/10/data-centre-pipeline-260bn-decade-cba.html
-
-  【持續監測】NextDC股價在澳交所崩跌42%——削減資本開支7.5億澳元，暫停所有土地收購
-  （2026年10月21日）【高度相關】。
-  來源：Fortune | https://fortune.com/2026/10/21/australia-nextdc-shares-fall-data-center/
-
-  【持續監測】南澳州規劃法規：數據中心早期施工現可豁免開發許可【高度相關】：修訂自2026年8月
-  13日起生效。
+  【持續監測】SA規劃法規修訂：數據中心早期施工現豁免開發審批【高度相關】：修訂自2026年8月13日
+  起生效。
   來源：SA Planning Portal | https://plan.sa.gov.au/news/article/2026/regulation-changes-to-provide-for-data-centre-early-works
 
-  【持續監測】Inligo Networks將南澳州定為海底電纜登陸錨點；與1414 Degrees簽署1吉瓦AI園區
+  【持續監測】Inligo Networks將南澳州定為海底電纜登陸錨點；與1414度就最高1吉瓦AI園區簽署
   非約束性協議【高度相關】。
   來源：Inligo Networks | https://www.inligonetworks.com/south-australias-digital-future-data-centres-energy-precincts-and-the-cable-systems/
 
-  【持續監測】CDC Data Centres計劃在瓦加瓦加建設150億澳元/1.4吉瓦區域性園區（2026年9月30日）
-  【高度相關】。
+  【持續監測】NextDC在維多利亞吉隆附近收購169公頃土地（2026年6月）
+  【注意：NextDC現已暫停所有進一步土地收購】。
+
+  【持續監測】CDC數據中心計劃在新南威爾士州瓦加瓦加建設150億澳元/1.4吉瓦區域園區
+  （2026年9月30日）【高度相關】。
   來源：Data Center Dynamics | https://www.datacenterdynamics.com/en/news/australias-cdc-plans-gigawatt-scale-data-center-campus-in-wagga-wagga/
 
-  【持續監測】南澳州數據中心建設管道：7個在建項目，12個在運行項目，合計約1,311兆瓦（2026年9月）。
+  【持續監測】南澳州數據中心管道：7個在建項目，12個運營中，共追蹤19個活躍項目，總計約1,311兆瓦
+  （RenewMap，2026年9月）。
 
-  【持續監測】數據中心工業用地溢價：2025至2026年全國同等工業用地可比價值溢價20.4%至63.3%。
+  【持續監測】數據中心工業用地溢價：2025至2026年在全澳各地超出同等工業分區土地價值20.4%至63.3%。
   來源：ASCLA
-
-  【持續監測】Firmus Technologies「南門計劃」合計南澳州2.7吉瓦容量。IPO於2026年10月8日前後崩潰；
-  CDC合作正式終止。
-
-  【持續監測】約84%的約9吉瓦NEM接入申請仍處於申請階段（德勤，2026年6月）。
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 資料來源：ABC News (abc.net.au) | Bloomberg (bloomberg.com) | RenewEconomy (reneweconomy.com.au) |
@@ -837,19 +852,16 @@ Dataconomy (dataconomy.com) | The Daily Guardian (thedailyguardian.com) |
 OzArab Media (ozarab.media) | Blockspace (blockspace.media) |
 The Epoch Times (theepochtimes.com) | LGA SA (lga.sa.gov.au) |
 Green Street News (greenstreetnews.com) | Baxtel (baxtel.com) | InDaily (indailysa.com.au) |
-ElectraNet NTx Project (ntxproject.com.au) | Reserve Bank of Australia (rba.gov.au) |
-Stock Journal (stockjournal.com.au) | RCRTech (rcrtech.com) | MLQ.AI (mlq.ai) |
-5MU (5mu.com.au) | CNN (cnn.com) | au.investing.com (au.investing.com) |
-Global Transmission Report (globaltransmission.info) | pv magazine (pv-magazine.com) |
-TaiyangNews (taiyangnews.info) | Westpac (westpac.com.au) | AirTrunk (airtrunk.com) |
-Nuclear News (nuclear-news.net) | Journalarta (journalarta.com) | PV Tech (pv-tech.org) |
+Capital Brief (capitalbrief.com) | ElectraNet NTx Project (ntxproject.com.au) |
+Reserve Bank of Australia (rba.gov.au) | Macquarie Data Centres (macquariedatacentres.com) |
+Stock Journal (stockjournal.com.au) | MLQ.AI (mlq.ai) |
 Australian Computer Society (acs.org.au) | The Mandarin (themandarin.com.au) |
-SBS News (sbs.com.au) | KuCoin (kucoin.com) | Capital Brief (capitalbrief.com) |
-Technology.org (technology.org) | Business News Australia (businessnewsaustralia.com) |
-inkl / Guardian Australia (inkl.com) | w.media (w.media) |
-Victorian Electoral Commission (vec.vic.gov.au) | SA Farmer (safarmer.com.au) |
-Poliwave (poliwave.com) | MinterEllison (minterellison.com) | NCC Group (nccgroup.com) |
-ScreenHub (screenhub.com.au) | Good Ancestors Project (goodancestors.org.au) |
-Partners Group (partnersgroup.com) | Keppel DC REIT (keppeldcreit.com) |
+KuCoin (kucoin.com) | Technology.org (technology.org) |
+Business News Australia (businessnewsaustralia.com) | SA Farmer (safarmer.com.au) |
+MinterEllison (minterellison.com) | Partners Group (partnersgroup.com) |
 Forbes Australia (forbes.com.au) | The New Daily (thenewdaily.com.au) |
-AI Brief (dailyaibrief.com) | Chip Dispatch (chipdispatch.com) | Nikkei Asia (asia.nikkei.com)
+Energy Council of Australia (energycouncil.com.au) | Westpac (westpac.com.au) |
+pv magazine (pv-magazine.com) | TaiyangNews (taiyangnews.info) | AirTrunk (airtrunk.com) |
+5MU (5mu.com.au) | CNN (cnn.com) | au.investing.com (au.investing.com) |
+Global Transmission Report (globaltransmission.info) | PV Tech (pv-tech.org) |
+Chip Dispatch (chipdispatch.com) | Nikkei Asia (asia.nikkei.com)
